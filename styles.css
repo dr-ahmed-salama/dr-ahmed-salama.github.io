@@ -229,7 +229,7 @@ ul{padding:0;list-style:none}
 .row:hover::before{transform:scaleY(1)}
 .row__n{font-family:var(--display);font-size:var(--fs-xs);letter-spacing:.14em;color:var(--ink-45);transition:color .4s}
 .row:hover .row__n{color:rgba(220,199,166,.6)}
-.row__title{font-family:var(--display);font-weight:600;font-size:clamp(1.05rem,2.4vw,1.7rem);line-height:1.25}
+.row__title{font-family:var(--display);font-weight:600;font-size:clamp(1.1rem,2.9vw,2.05rem);line-height:1.2;letter-spacing:-.01em}
 .row__desc{display:none;font-size:var(--fs-sm);color:var(--ink-70);transition:color .4s;line-height:1.8}
 .row:hover .row__desc{color:rgba(220,199,166,.72)}
 .row__arrow{width:1.9rem;height:1.9rem;border:1px solid var(--line-strong);border-radius:50%;display:grid;place-items:center;transition:border-color .4s,transform .5s var(--ease)}
